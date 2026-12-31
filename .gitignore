@@ -1,0 +1,11 @@
+# Compilados y carpetas de IDE
+cmake-build-*/
+build/
+bin/
+obj/
+*.exe
+*.o
+*.obj
+*.a
+.idea/
+.vscode/
